@@ -1,2 +1,2 @@
-Git is version control system. This is a chnage made in master file.
+Git is version control system and it is easy to learn
 
